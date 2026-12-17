@@ -11348,8 +11348,7 @@ semver@5.0.1:
   resolved "https://registry.yarnpkg.com/semver/-/semver-5.0.1.tgz#9fb3f4004f900d83c47968fe42f7583e05832cc9"
 
 semver@^5.3.0, semver@^5.6.0, semver@~5.7.0:
-  version "5.7.0"
-  resolved "https://registry.yarnpkg.com/semver/-/semver-5.7.0.tgz#790a7cf6fea5459bac96110b29b60412dc8ff96b"
+  version "5.7.3"
 
 semver@^6.1.1:
   version "6.2.0"
