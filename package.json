@@ -103,7 +103,7 @@
     "request-promise": "^4.2.2",
     "sass-loader": "^7.0.3",
     "seedrandom": "^2.4.3",
-    "semver": "~5.7.0",
+    "semver": "~6.3.0",
     "send": "^0.16.2",
     "sequelize": "^5.15.1",
     "sinon": "^6.0.0",
